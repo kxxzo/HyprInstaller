@@ -6,7 +6,7 @@ hl.monitor({
   --transform = 0,
   --scale = 1,
   bitdepth = 10,
-  --cm = "srgb",
+  cm = "srgb",
 })
 
 hl.monitor({

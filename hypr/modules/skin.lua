@@ -35,6 +35,7 @@ hl.config({
       ignore_opacity = true,
       new_optimizations = true,
       xray = true,
+      popups = true,
     },
     shadow = {
       enabled = true,
@@ -57,6 +58,7 @@ hl.layer_rule({
     name = "blur-quickshell",
     match = { namespace = "quickshell-ui"},
     blur = true,
+    ignore_alpha = 0.01,
     no_anim = true,
 })
 

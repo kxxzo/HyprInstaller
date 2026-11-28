@@ -36,4 +36,4 @@ hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 1, spring = "smoo
 hl.animation({ leaf = "fadeIn", enabled = true, speed = 1, spring = "smooth-ultra-fast" })
 hl.animation({ leaf = "fadeOut", enabled = true, speed = 1, spring = "smooth-ultra-fast" })
 
-hl.animation({ leaf = "zoomFactor", enabled = true, speed = 1, spring = "smooth-fast" })
+hl.animation({ leaf = "zoomFactor", enabled = true, speed = 1, spring = "hard-fast" })

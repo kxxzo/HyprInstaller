@@ -13,14 +13,20 @@ hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("~/wallpaper_random.sh"))
 -- Launcher --
 --------------
 
-local launcher = "qs -p ~/.config/quickshell/launcher.qml ipc call launcher toggle"
+local launcher = "qs ipc call launcher toggle"
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(launcher))
+
+local calendar = "qs ipc call calendar toggle"
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(calendar))
+
+local media = "qs ipc call media toggle"
+hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd(media))
 
 --------------
 -- Terminal --
 --------------
 
-local terminal = "kitty"
+local terminal = "foot"
 hl.bind(mainMod .. " + X", hl.dsp.exec_cmd(terminal))
 
 ----------------------
