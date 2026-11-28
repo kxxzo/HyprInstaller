@@ -18,7 +18,7 @@ console_title_template = "{{.UserName}}{{if .Root}} :: root{{end}} :: {{.Shell}}
 
     [blocks.segments.options]
       style = 'agnoster_short'
-      home_icon = '✼'
+      home_icon = '✻'
 
   [[blocks.segments]]
     type = 'git'
